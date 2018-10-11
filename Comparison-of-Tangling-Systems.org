@@ -1,4 +1,4 @@
-#+title: Comparison of Tangling System
+#+title: Comparison of Tangling Systems
 
 - [[https://github.com/OrgTangle/discussion/issues/4][issue of this page]]
 
