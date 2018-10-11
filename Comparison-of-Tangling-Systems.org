@@ -2,7 +2,7 @@
 
 - [[https://github.com/OrgTangle/discussion/issues/4][issue of this page]]
 
-|        | Language | License | NoWeb | Code block                |
-|--------+----------+---------+-------+---------------------------|
-| org-rs | rust     | GPLv3   | non   | only global property-line |
-|        |          |         |       |                           |
+|        | Language | License       | NoWeb |
+|--------+----------+---------------+-------|
+| org-rs | rust     | GPLv3         | no    |
+| Worgle | C        | Public Domain | Yes   |
